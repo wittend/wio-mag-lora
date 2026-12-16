@@ -20,7 +20,7 @@
 4.  Set Up Project Repository & Environment
       - Create a project folder (e.g., xiao-mag-halo if it does not exist.).
       - Add subfolders: assets, docs, src, dist, and a KiCad project folder.
-      - Add a software_requirements.md file to the main folder.
+      - Add a software_requirements.md file (now `docs/software_requirements.md`).
       - Initialize Git (git init) on the top-level directory and confirm GitHub access. (only if this has not already been done)
 
 5.  Develop Hardware & Software

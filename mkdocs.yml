@@ -1,0 +1,22 @@
+site_name: wio-mag-lora
+site_description: Dormant exploration — solar-powered LoRa magnetometer node on the Seeed Wio-S3 integrated module (docs archive)
+repo_url: https://gitea.kd0eag.net/dave/wio-mag-lora
+docs_dir: docs
+
+theme:
+  name: material
+  features:
+    - navigation.sections
+    - toc.follow
+
+markdown_extensions:
+  - tables
+  - fenced_code
+  - admonition
+  - attr_list
+  - toc:
+      permalink: true
+
+nav:
+  - Home: index.md
+  - Software requirements: software_requirements.md
